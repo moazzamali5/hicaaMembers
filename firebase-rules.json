@@ -1,0 +1,9 @@
+{
+  "rules": {
+    "members": {
+      ".read": true,
+      ".write": true,
+      ".indexOn": ["card_no", "contact", "name", "created_at"]
+    }
+  }
+}
